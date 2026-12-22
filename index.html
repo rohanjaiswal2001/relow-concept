@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relow | Sparkling probiotic soda</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Relow, redesigned">
+<meta property="og:description" content="A concept site for Relow probiotic soda. Swing the light, pick a can, pour the soda.">
+<meta property="og:url" content="https://rohanjaiswal2001.github.io/relow-concept/">
+<meta property="og:image" content="https://rohanjaiswal2001.github.io/relow-concept/assets/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Sparkling probiotic soda with zero sugar, zero caffeine and 1 billion+ CFU probiotics. Pick Lemon, Orange or Mango.">
+<meta name="theme-color" content="#010b1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;800&display=swap">
+<link rel="preload" as="image" href="assets/logo-white.webp" crossorigin>
+<link rel="icon" href="assets/favicon.png">
+<link rel="modulepreload" href="vendor/three.min.js">
+<link rel="stylesheet" href="css/hero.css">
+<script>document.documentElement.className = 'js loading'</script>
+</head>
+<body>
+<div class="logo" role="img" aria-label="Relow"></div>
+<header class="bar">
+  <nav class="bar__links" aria-label="Main">
+    <a href="https://www.drinkrelow.com/pages/our-story">Our story</a>
+    <a href="https://www.drinkrelow.com/pages/faqs">FAQs</a>
+  </nav>
+  <a class="shop" id="shop" href="https://www.drinkrelow.com/products/relow-lemon">Shop Lemon</a>
+</header>
+<p class="loader" id="count" aria-hidden="true">0%</p>
+
+<main>
+  <div class="reel">
+  <section class="hero" id="hero" aria-labelledby="flavour">
+    <canvas class="hero__stage" id="stage" aria-hidden="true"></canvas>
+    <img class="hero__still" id="still" alt="" hidden>
+    <noscript><img class="hero__still" src="assets/still-lemon.webp" alt=""></noscript>
+    <div class="hero__copy">
+      <h1 class="flavour" id="flavour" aria-live="polite">Lemon</h1>
+      <p class="note" id="note">Zesty, light and refreshing</p>
+      <fieldset class="picker" id="picker">
+        <legend class="sr">Pick a flavour</legend>
+        <label><input type="radio" name="flavour" value="mango"><span>Mango</span></label>
+        <label><input type="radio" name="flavour" value="lemon" checked><span>Lemon</span></label>
+        <label><input type="radio" name="flavour" value="orange"><span>Orange</span></label>
+      </fieldset>
+    </div>
+    <div class="facts">
+      <div class="fact">
+        <h2>Zero sugar.</h2>
+        <p>Stevia does the sweetening instead.</p>
+      </div>
+      <div class="fact">
+        <h2>No caffeine.</h2>
+        <p>Have one in the morning, or right before bed.</p>
+      </div>
+      <div class="fact">
+        <h2><span id="cfu">1.2</span> billion probiotics.</h2>
+        <p>That is the count of live Bacillus subtilis printed on every can.</p>
+      </div>
+      <div class="fact">
+        <h2><span id="kcal">10.1</span> calories.</h2>
+        <p>That covers the whole 250 ml can, bubbles included.</p>
+      </div>
+      <div class="fact fact--table">
+        <h2>Nutrition facts</h2>
+        <table>
+          <thead><tr><th scope="col"><span class="sr">Nutrient</span></th><th scope="col">100 ml</th><th scope="col">250 ml can</th><th scope="col">% RDA</th></tr></thead>
+          <tbody id="nutrition">
+            <tr><th scope="row">Energy <small>kcal</small></th><td>4.04</td><td>10.10</td><td>0.51</td></tr>
+            <tr><th scope="row">Protein <small>g</small></th><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Carbohydrates <small>g</small></th><td>1.01</td><td>2.53</td><td>–</td></tr>
+            <tr><th scope="row">Dietary fibre <small>g</small></th><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Total sugar <small>g</small></th><td>0.00</td><td>0.00</td><td>–</td></tr>
+            <tr><th scope="row">Added sugar <small>g</small></th><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Total fat <small>g</small></th><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Cholesterol <small>mg</small></th><td>0.00</td><td>0.00</td><td>–</td></tr>
+            <tr><th scope="row">Sodium <small>mg</small></th><td>4.63</td><td>11.58</td><td>0.58</td></tr>
+            <tr><th scope="row">Probiotics <small>bn CFU</small></th><td>–</td><td>1.20</td><td>–</td></tr>
+          </tbody>
+        </table>
+        <p>Approximate values. RDA is per can, based on a 2,000 calorie diet.</p>
+      </div>
+    </div>
+    <section class="buy" id="buy" aria-labelledby="buy-title">
+      <div class="buy__flavour">
+        <h2 id="buy-title">Take some home.</h2>
+        <fieldset class="picker picker--ink">
+          <legend class="sr">Flavour</legend>
+          <label><input type="radio" name="buy-flavour" value="mango"><span>Mango</span></label>
+          <label><input type="radio" name="buy-flavour" value="lemon" checked><span>Lemon</span></label>
+          <label><input type="radio" name="buy-flavour" value="orange"><span>Orange</span></label>
+        </fieldset>
+      </div>
+      <div class="buy__pack">
+        <fieldset class="packs">
+          <legend class="sr">Pack size</legend>
+          <label><input type="radio" name="pack" value="6" checked><span><b>6 cans</b><b>₹649 <s>₹720</s></b><small>About ₹108 a can</small></span></label>
+          <label><input type="radio" name="pack" value="12"><span><b>12 cans</b><b>₹1,199 <s>₹1,440</s></b><small>About ₹100 a can</small></span></label>
+        </fieldset>
+        <a class="buy__go" id="buy-link" href="https://www.drinkrelow.com/products/relow-lemon?variant=50328514429206">Shop Lemon, 6 cans</a>
+        <p>Free delivery. Can’t choose? <a href="https://www.drinkrelow.com/products/variety-pack">Get two of each</a></p>
+      </div>
+    </section>
+    <p class="hint" id="hint">Swipe the cans or drag the light, then scroll</p>
+    <p class="credit">Concept redesign, not the official Relow store</p>
+  </section>
+  </div>
+
+  <div class="close" id="close">
+    <svg class="sr" aria-hidden="true"><symbol id="cube" viewBox="0 0 40 44"><path class="t" d="M20 2 38 12 20 22 2 12Z"/><path class="l" d="M2 12 20 22V42L2 32Z"/><path class="r" d="M38 12 20 22V42L38 32Z"/></symbol></svg>
+
+    <section class="versus" aria-labelledby="versus-title">
+      <h2 id="versus-title">Why Relow?</h2>
+      <div class="why">
+        <figure><img src="assets/why-sugar.webp" width="707" height="900" alt="Rows of white sugar cubes" loading="lazy"><figcaption><b>Zero sugar</b> Naturally sweetened with stevia. No sucralose, no aspartame.</figcaption></figure>
+        <figure><img src="assets/why-probiotics.webp" width="1200" height="600" alt="Probiotic bacteria, magnified" loading="lazy"><figcaption><b>1 billion+ probiotics</b> Bacillus subtilis in every can. Shelf-stable, so it needs no refrigeration.</figcaption></figure>
+        <figure><img src="assets/why-caffeine.webp" width="736" height="981" alt="A coffee bean shape drawn in ground coffee" loading="lazy"><figcaption><b>Zero caffeine</b> Light, fizzy and made for every day. Enjoy it any time, without the jitters.</figcaption></figure>
+      </div>
+      <table id="versus">
+        <thead><tr><th scope="col"><span class="sr">What is inside</span></th><th scope="col">Relow</th><th scope="col">Regular soda</th></tr></thead>
+        <tbody>
+          <tr class="versus__sugar"><th scope="row">Sugar</th><td><span class="cubes" aria-hidden="true"><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg></span>0 g</td><td><span class="cubes" aria-hidden="true"><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg><svg viewBox="0 0 40 44"><use href="#cube"/></svg></span>26 to 30 g</td></tr>
+          <tr><th scope="row">Sweetened with</th><td>Stevia</td><td>Sugar or corn syrup</td></tr>
+          <tr><th scope="row">Live probiotics</th><td>Over 1 billion</td><td>None</td></tr>
+          <tr><th scope="row">Caffeine</th><td>None</td><td>Often</td></tr>
+        </tbody>
+      </table>
+      <p>One cube is about 4 g. Regular soda figures are from drinkrelow.com.</p>
+    </section>
+
+    <section class="said" aria-labelledby="said-title">
+      <h2 id="said-title">Said out loud</h2>
+      <figure class="said--lemon"><blockquote>“so crisp and tangy, exactly what i needed as a soda replacement”</blockquote><figcaption>Aryan M. on Lemon</figcaption></figure>
+      <figure class="said--orange"><blockquote>“switched from regular orange soda to this and not going back”</blockquote><figcaption>Lakshmi N. on Orange</figcaption></figure>
+      <figure class="said--mango"><blockquote>“the mango flavour is super natural tasting, not artificial at all”</blockquote><figcaption>Abhinav S. on Mango</figcaption></figure>
+    </section>
+
+    <section class="loop loop--press" aria-labelledby="press-title" style="--copies: 2">
+      <h2 id="press-title">As featured in</h2>
+      <div class="loop__run"><ul><li><img src="assets/logos/press-ndtvprofit.webp" width="107" height="56" alt="NDTV Profit" loading="lazy"></li><li><img src="assets/logos/press-toi.webp" width="127" height="47" alt="The Times of India" loading="lazy"></li><li><img src="assets/logos/press-ndtvfood.webp" width="111" height="54" alt="NDTV Food" loading="lazy"></li><li><img src="assets/logos/press-midday.webp" width="162" height="37" alt="Mid-day" loading="lazy"></li><li><img src="assets/logos/press-nod.webp" width="91" height="60" alt="The Nod" loading="lazy"></li><li><img src="assets/logos/press-indiatimes.webp" width="170" height="26" alt="Indiatimes" loading="lazy"></li><li><img src="assets/logos/press-whatshot.webp" width="78" height="60" alt="What's Hot" loading="lazy"></li><li><img src="assets/logos/press-timesprime.webp" width="170" height="32" alt="Times Prime" loading="lazy"></li><li><img src="assets/logos/press-hypetrics.webp" width="157" height="38" alt="Hypetrics" loading="lazy"></li><li><img src="assets/logos/press-dailyhunt.webp" width="152" height="39" alt="Dailyhunt" loading="lazy"></li><li><img src="assets/logos/press-startuppedia.webp" width="157" height="38" alt="Startup Pedia" loading="lazy"></li><li><img src="assets/logos/press-warpaint.webp" width="129" height="47" alt="Warpaint Journal" loading="lazy"></li></ul><ul aria-hidden="true"><li><img src="assets/logos/press-ndtvprofit.webp" width="107" height="56" alt="" loading="lazy"></li><li><img src="assets/logos/press-toi.webp" width="127" height="47" alt="" loading="lazy"></li><li><img src="assets/logos/press-ndtvfood.webp" width="111" height="54" alt="" loading="lazy"></li><li><img src="assets/logos/press-midday.webp" width="162" height="37" alt="" loading="lazy"></li><li><img src="assets/logos/press-nod.webp" width="91" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/press-indiatimes.webp" width="170" height="26" alt="" loading="lazy"></li><li><img src="assets/logos/press-whatshot.webp" width="78" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/press-timesprime.webp" width="170" height="32" alt="" loading="lazy"></li><li><img src="assets/logos/press-hypetrics.webp" width="157" height="38" alt="" loading="lazy"></li><li><img src="assets/logos/press-dailyhunt.webp" width="152" height="39" alt="" loading="lazy"></li><li><img src="assets/logos/press-startuppedia.webp" width="157" height="38" alt="" loading="lazy"></li><li><img src="assets/logos/press-warpaint.webp" width="129" height="47" alt="" loading="lazy"></li></ul></div>
+      <button class="loop__stop" type="button" aria-pressed="false" aria-label="Pause the as featured in logos">Pause</button>
+    </section>
+
+    <figure class="founder">
+      <img src="assets/founder.webp" width="900" height="815" alt="Bhavya Vij, founder of Relow, in front of a bright blue bay" loading="lazy">
+      <div class="founder__say">
+      <blockquote><span>“I didn’t want to quit soda.</span> <span>I just wanted a better version of it.”</span></blockquote>
+      <figcaption>Bhavya Vij, founder. <a href="https://www.drinkrelow.com/pages/our-story">Read the story</a></figcaption>
+      </div>
+    </figure>
+
+    <section class="boxes" aria-labelledby="boxes-title">
+      <h2 id="boxes-title">Pick your pack</h2>
+      <p>The more cans in the box, the less you pay for each one.</p>
+      <ul>
+        <li><a href="https://www.drinkrelow.com/products/variety-pack"><img src="assets/pack-6.webp" width="1100" height="757" alt="" loading="lazy"><b>The Variety Pack</b><span>6 cans, 2 of each flavour</span><span>₹649 <s>₹720</s></span><strong>₹108 a can</strong></a></li>
+        <li><a href="https://www.drinkrelow.com/products/relow-lemon?variant=50953310699798"><img src="assets/pack-12.webp" width="1100" height="756" alt="" loading="lazy"><b>Lemon, pack of 12</b><span>Also in Orange and Mango</span><span>₹1,199 <s>₹1,440</s></span><strong>₹100 a can</strong></a></li>
+        <li><a href="https://www.drinkrelow.com/products/the-relow-case"><img src="assets/pack-24.webp" width="953" height="670" alt="" loading="lazy"><b>The Relow Case</b><span>24 cans, pick a flavour</span><span>₹2,199 <s>₹2,880</s></span><strong>₹92 a can</strong></a></li>
+      </ul>
+    </section>
+
+    <section class="loop loop--find" aria-labelledby="find-title" style="--copies: 4">
+      <h2 id="find-title">Find us at</h2>
+      <div class="loop__run"><ul><li><img src="assets/logos/find-blinkit.webp" width="60" height="60" alt="Blinkit" loading="lazy"></li><li><img src="assets/logos/find-instamart.webp" width="60" height="60" alt="Swiggy Instamart" loading="lazy"></li><li><img src="assets/logos/find-amazon.webp" width="73" height="60" alt="Amazon" loading="lazy"></li><li><img src="assets/logos/find-jiomart.webp" width="135" height="44" alt="JioMart" loading="lazy"></li><li><img src="assets/logos/find-greenr.webp" width="98" height="60" alt="Greenr" loading="lazy"></li><li><img src="assets/logos/find-daalchini.webp" width="123" height="49" alt="Daalchini" loading="lazy"></li><li><img src="assets/logos/find-kaze.webp" width="110" height="55" alt="Kaze Living" loading="lazy"></li></ul><ul aria-hidden="true"><li><img src="assets/logos/find-blinkit.webp" width="60" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-instamart.webp" width="60" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-amazon.webp" width="73" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-jiomart.webp" width="135" height="44" alt="" loading="lazy"></li><li><img src="assets/logos/find-greenr.webp" width="98" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-daalchini.webp" width="123" height="49" alt="" loading="lazy"></li><li><img src="assets/logos/find-kaze.webp" width="110" height="55" alt="" loading="lazy"></li></ul><ul aria-hidden="true"><li><img src="assets/logos/find-blinkit.webp" width="60" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-instamart.webp" width="60" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-amazon.webp" width="73" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-jiomart.webp" width="135" height="44" alt="" loading="lazy"></li><li><img src="assets/logos/find-greenr.webp" width="98" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-daalchini.webp" width="123" height="49" alt="" loading="lazy"></li><li><img src="assets/logos/find-kaze.webp" width="110" height="55" alt="" loading="lazy"></li></ul><ul aria-hidden="true"><li><img src="assets/logos/find-blinkit.webp" width="60" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-instamart.webp" width="60" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-amazon.webp" width="73" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-jiomart.webp" width="135" height="44" alt="" loading="lazy"></li><li><img src="assets/logos/find-greenr.webp" width="98" height="60" alt="" loading="lazy"></li><li><img src="assets/logos/find-daalchini.webp" width="123" height="49" alt="" loading="lazy"></li><li><img src="assets/logos/find-kaze.webp" width="110" height="55" alt="" loading="lazy"></li></ul></div>
+      <button class="loop__stop" type="button" aria-pressed="false" aria-label="Pause the find us at logos">Pause</button>
+    </section>
+
+    <section class="finale" id="finale" aria-labelledby="finale-title">
+      <img src="assets/still-all.webp" width="2400" height="1434" loading="lazy" alt="Mango, Lemon and Orange cans, all lit by the glowing Relow logo">
+      <h2 id="finale-title">Which one first?</h2>
+      <p class="finale__pick"><a href="#buy" data-flavour="mango">Mango</a> <a href="#buy" data-flavour="lemon">Lemon</a> <a href="#buy" data-flavour="orange">Orange</a></p>
+    </section>
+
+    <footer class="foot">
+      <nav aria-label="Footer">
+        <a href="https://www.drinkrelow.com/products/variety-pack">Variety pack</a>
+        <a href="https://www.drinkrelow.com/products/make-your-own-pack">Make your own pack</a>
+        <a href="https://www.drinkrelow.com/pages/our-story">Our story</a>
+        <a href="https://www.drinkrelow.com/pages/faqs">FAQs</a>
+        <a href="https://www.instagram.com/drinkrelow">Instagram</a>
+      </nav>
+      <p>Free delivery. Best served chilled.</p>
+      <p>Concept redesign, not the official Relow store</p>
+    </footer>
+  </div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
