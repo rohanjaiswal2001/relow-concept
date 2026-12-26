@@ -1,4 +1,4 @@
 # Relow, redesigned
 
 A concept redesign of the Relow probiotic soda site. Not the official Relow store.
-Plain HTML, CSS and JavaScript with Three.js. No build step: `python3 -m http.server 4173`, then open http://localhost:4173.
+These pages are exported from a Shopify theme. The cart is a stand-in: nothing can be bought or sent here.
